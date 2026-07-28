@@ -1,0 +1,106 @@
+<header>
+    <h1>HTML5</h1>
+    <h2>Tabla de contenidos</h2>
+  
+    <!--No es obligatorio colocar el bloque nav en el header pero es muy común colocarlo en ese lugar-->
+    <nav>
+      <ol>
+        <li><a href="#intro">Introducción</a></li>
+        <li><a href="#semanticos">Elementos semanticos</a></li>
+        <li><a href="#divSpan">Div y Span</a></li>
+        <li><a href="#logo">Logo</a></li>
+        <li><a href="#ref">Referencias</a></li>
+      </ol>
+    </nav>
+  </header>
+  
+  <main>
+    <article>
+      <header id="intro">
+        <h2>Introducción</h2>
+      </header>
+      <p>HTML5 es un estandar de HTML publicado en el año 2014. Es el estandar más actual y todavía se están adaptando los sitios Web, existen muchos sitios que utilizan HTML4 dado que fue utilizado por más de 14 años.
+      <p>HTML5 incorpora nuevos tags para los bloques de contenidos como estamos viendo en esta clase. </p>
+      <p>Según Wikipedia: <br>
+      <bt Markup Language, verlockquote>
+        HTML 5 (HyperTexsión 5) es la quinta revisión importante del lenguaje básico de la World Wide Web, HTML. HTML5 específica dos variantes de sintaxis para HTML: una «clásica», HTML (text/html), conocida como HTML5, y una variante XHTML conocida como sintaxis XHTML 5 que deberá servirse con sintaxis XML (application/xhtml+xml).1​2​ Esta es la primera vez que HTML y XHTML se han desarrollado en paralelo. La versión definitiva de la quinta revisión del estándar se publicó en octubre de 2014.3​
+  
+        Al no ser reconocido en viejas versiones de navegadores por sus nuevas etiquetas, se recomienda al usuario común actualizar su navegador a la versión más nueva, para poder disfrutar de todo el potencial que provee HTML 5.
+      </blockquote>
+    </article>
+    <!-- Ejemplo de aside, esto podría estar en un costado del sitio si aplicamos estilos, es una información complementaria -->
+    <aside>
+      <h4>UNAHUR</h4>
+      <p>¿Te interesaría aprender a programar con HTML? Te esperamos en UNAHUR</p>
+      <a href="https://unahur.edu.ar/" target="_blank">
+        <img src="https://drive.google.com/uc?export=view&id=1yhbYzViMT8G6_TULblC0RD9WsGyEDFE2" alt="Logo de la universidad de Hurlingham" title="Logo UNAHUR" width="100"></img>
+      </a>
+  
+    </aside>
+  
+    <section id="semanticos">
+      <header>
+        <h2>Elementos semánticos</h2>
+      </header>
+  
+      <p>Estos son algunos de los elementos semanticos de HTML5: <br>
+      <ul>
+        <li>&lt;header&gt; Introducción a la pagina completa o un bloque puntual como article, section, aside, etc.</li>
+        <li>&lt;footer&gt; Pie utilizado para la página o para un bloque. Normalmente utilizado para colocar datos de contacto, autores y copyrights entre otras cosas.</li>
+        <li>&lt;nav&gt; Links de navegación, pueden existir más de un nav por página. Por lo general se muestra en la parte superor o en alguno de los costados.</li>
+        <li>&lt;section&gt; Define secciones del documento, por ejemplo esta lista está dentro de la sección 'Elementos Semanticos'. Para sitios como Mercadolibre podría ser la sección que muestra productos recomendados, otra los últimos buscados, etc.</li>
+        <li>&lt;article&gt; Contenido que tiene sentido por si mismo sin necesidad del contexto de la página. Por ejemplo tenemos la introducción a HTML5 como artículo, si lo leo sin ver el resto de la página es un bloque completo, comprensible por si mismo. Para un sitio de noticias cada una de las noticias es un articulo, si fuera un blog cada publicación sería un artículo.</li>
+        <li>&lt;aside&gt; Contenido distinto al principal, puede ser algun tipo de información relacionada que pueda ser útil. Por ejemplo en este caso tiene información sobre la universidad por la relación con HTML5 en la misma.</li>
+        <li>&lt;details&gt; Información extra que el usuario puede ocultar o mostrar. Se debe agregar &lt;summary&gt; para mostrar el texto en la linea superior, por ejemplo: <br>
+          <details>
+            <summary>Prueba de detalles o details</summary>
+            <p>Mostrando más información!</p>
+            <p>y más..</p>
+          </details>
+        <li>&lt;figure&gt; Imagen utilizada como referencia, se le puede agregar &lt;figcaption&gt; </li>
+        <li>&lt;figcaption&gt; Utilizado para el texto que va debajo de una figura. Hay un ejemplo de figure y de figcaption más abajo en la sección 'Logo'. </li>
+  
+      </ul>
+    </section>
+  
+    <section>
+      <header id="divSpan">
+        <h2>&lt;div&gt; y &lt;span&gt;</h2>
+        <h4>Si un bloque no entra en las definiciones de los bloques semanticos nos quedan los viejos y conocidos &lt;div&gt; y &lt;span&gt; </h4>
+      </header>
+  
+      <p>Existen otros dos elementos que permiten armar bloques de código que no tienen un significado semántico. Si se quiere aplicar un estilo en CSS o manipular JS a una parte dentro de un párrafo tipo &lt;p&gt; podemos marcarlo con &lt;span&gt; para colocar un id o una clase que luego nos permitirá identificarlos desde <span id="cssjs">CSS o JS</span>.</p>
+      <p>&lt;div&gt; debe ser utilizado cuando se quiere identificar un bloque que no encaja entre las definiciones semánticas de HTML5 pero se desea identificar con alguna finalidad, posiblemente aplicar estilos CSS o códigos de JS como en el caso de span.<br>
+        Me atrevo a decir que 'div' es el tag más utilizado en HTML, los invito a inspeccionar los elementos del código HTML una página Web que les guste y van a ver de lo que estoy hablando.
+      </p>
+    </section>
+  
+    <!-- Algunos ejemplos más-->
+    <section>
+      <header id="logo">
+        <h2>Logo</h2>
+      </header>
+  
+      <figure>
+        <img src="http://courses.edx.org/asset-v1:W3Cx+HTML5.0x+1T2017+type@asset+block@html5_logo.png" alt="HTML5 Logo">
+        <figcaption>Fig1. - Logo de HTML5</figcaption>
+      </figure>
+  
+    </section>
+  
+    <section>
+  
+      <header id="ref">
+        <h2>Referencias</h2>
+      </header>
+  
+      <p>El contenido de esta página fue generado para la sexta clase del taller.</p>
+  
+    </section>
+  
+  </main>
+  
+  <footer>
+    <p>© 2022 Matias Garcia Vazquez</p>
+    <p><a href="mailto:matiasgv87@gmail.com">Contactar</a></p>
+  </footer>
